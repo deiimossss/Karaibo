@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Karaïbo</title>
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#top"><h3>Accueil</h3></a></li>
+                <li><a href="#incontournables"><h3>Nos sites</h3></a></li>
+                <li><a href="#tarifs"><h3>Tarifs</h3></a></li>
+                <li><a href="#reservation"><h3>Contact</h3></a></li>
+            </ul>
+        </nav>
+            <header>
+            <h1>Karaïbo - Voyages au coeur du Mexique</h1>
+                <h2>Découvrez trois sites incontournables du Yucatán.</h2>
+            </header>
+                <section id="bio">
+                    <p>Bienvenue chez Karaïbo, votre agence de voyage spécialiste des merveilles du Mexique. Nous vous invitons à découvrir un pays vibrant, où nature, histoire et culture se rencontrent pour offrir des expériences inoubliables. Laissez-vous émerveiller par les cenotes du Yucatán, oasis secrètes aux eaux turquoise nichées au cœur de la jungle. Plongez dans l’histoire fascinante de la civilisation maya en visitant Chichén Itzá, l’une des sept nouvelles merveilles du monde. Terminez votre voyage en beauté avec le musée sous-marin MUSA, un lieu unique où l’art et la vie marine se mêlent dans un décor spectaculaire. Avec Karaïbo, chaque séjour est pensé pour vous offrir détente, aventure et émerveillement. Ensemble, créons le voyage mexicain qui vous ressemble.</p>
+                </section>
+                    <div class="info">
+                        <div class="btn"><a href="#incontournables">DECOUVRIR NOS SITES</a></div>
+                        <div class="btn"><a href="#reservation">DEMANDER UN DEVIS</a></div>
+                    </div>
+                        <h2 class="titre" id="incontournables">Les incontournables du Yucatán</h2>
+        <div class="destinations" id="destinations">
+             <div class="card">
+                <img src="images/cenotes.jpg" alt="Cenotes Xoch Cuzama">
+                     <video src="videos/cenotes.mov" muted autoplay loop><a href="cenotes/index.html"></a>></video>
+                            <p class="caption">Cenotes Xooch Cuzama</p>
+            </div>
+        <div class="card">
+                <img src="images/itzajour.jpg" alt="Chichen Itzá">
+                    <video src="videos/itza.mov" muted autoplay loop></video>
+                        <p class="caption">Chichén Itzá</p>
+            </div>
+        <div class="card">
+                <img src="images/musa.webp" alt="Musa">
+                    <video src="videos/musa.mov" muted autoplay loop></video>
+                        <p class="caption">Musa</p>
+            </div>
+        </div>
+        <div class="video">
+            <a href="videos/cenotes.mov">cenotes</a>
+            <a href="videos/itza.mov">itza</a>
+            <a href="videos/musa.mov">musa</a>
+        </div>
+            <img src="images/karaibo.png" class="logo" id="top"> 
+                    <h2 id="tarifs">Tarifs</h2>
+                        <table border="1">
+                            <tr>
+                                <th>Site</th>
+                                <th>Durée</th>
+                                <th>Inclus</th>
+                                <th>Prix</th>
+                            </tr>
+                                <td>MUSA</td>
+                                <td>1/2 journée</td>
+                                <td>Snorkeling + guide</td>
+                                <td>89 €</td>
+                            <tr>
+                                <td>Chichen Itzá</td>
+                                <td>Journée</td>
+                                <td>Transport + guide</td>
+                                <td>129 €</td>
+                            </tr>
+                            <tr>
+                                <td>Cenotes Xooch Cuzama</td>
+                                <td>Journée</td>
+                                <td>Accès + guide</td>
+                                <td>99 €</td>
+                            </tr>
+                        </table>
+                          <fieldset id="reservation">
+                            <div class="form-blur">
+                              <legend><h2>Demande d’informations / réservation</h2></legend>
+                                <section id="reservation">
+                                    <form method="post">
+                                        <div class="form-group">
+                                            <label for="nom">Nom</label>
+                                            <input type="text" id="nom" name="nom" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email</label>
+                                            <input type="email" id="email" name="email" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="site">Site touristique</label>
+                                                <select id="site" name="site" required>
+                                                    <option value="">-- Choisir un site --</option>
+                                                    <option value="musa">MUSA</option>
+                                                    <option value="chichen-itza">Chichén Itzá</option>
+                                                    <option value="cenotes">Cenotes</option>
+                                                </select>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="date">Date souhaitée</label>
+                                            <input type="date" id="date" name="date">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="personnes">Nombre de personnes</label>
+                                            <input type="number" id="personnes" name="personnes" min="1" value="1">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="message">Message</label>
+                                            <textarea id="message" name="message" placeholder="Votre message..."></textarea>
+                                        </div>
+                                        <div class="form-group">
+                                            <input type="submit" value="Envoyer">
+                                        </div>
+                                    </form>
+                                </div>
+                          </fieldset>
+            <footer>
+                <p>© 2025 Karaïbo. Tous droits réservés.</p>
+            </footer>
+    </body>
+</html>
